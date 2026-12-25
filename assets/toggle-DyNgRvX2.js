@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{n as t,t as n}from"./toggle-C16Ryh2-.js";import{t as r}from"./Toggle-Bxq-8Atn.js";var i=e();function a({size:e,startIcon:a,endIcon:o,label:s,...c}){return(0,i.jsxs)(r,{...c,render:(0,i.jsx)(n,{size:e}),children:[a,(0,i.jsx)(t,{children:s}),o]})}export{a as t};

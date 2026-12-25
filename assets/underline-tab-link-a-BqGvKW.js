@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{t}from"./lib-DRc2N_pv.js";import{r as n}from"./tabs-list-BRq6JP2O.js";var r=e();function i({to:e,linkProps:i,...a}){return a.disabled?(0,r.jsx)(n,{...a}):(0,r.jsx)(n,{...a,nativeButton:!1,render:(0,r.jsx)(t,{to:e,...i})})}export{i as t};

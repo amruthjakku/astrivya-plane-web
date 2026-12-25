@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{g as t}from"./dist-Ze8i-dj6.js";var n=e();function r({children:e,gradient:r=!1,className:i}){return(0,n.jsx)(`div`,{className:t(`h-screen w-full overflow-hidden ${r?``:`bg-surface-1`}`,i),children:e})}export{r as t};

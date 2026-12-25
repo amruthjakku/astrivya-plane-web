@@ -1,0 +1,1 @@
+import{W as e,Y as t}from"./utils-T2gBqXAl.js";import{t as n}from"./store-context-D0OBRpVj.js";var r=t(e()),i=()=>{let e=(0,r.useContext)(n);if(e===void 0)throw Error(`useProjectFilter must be used within StoreProvider`);return e.projectRoot.projectFilter};export{i as t};

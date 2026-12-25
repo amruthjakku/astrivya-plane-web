@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{t}from"./Separator-Cl55zjk-.js";import{t as n}from"./menu-separator-CCKpfQ4q.js";var r=e();function i(e){return(0,r.jsx)(t,{...e,render:(0,r.jsx)(n,{})})}export{i as t};

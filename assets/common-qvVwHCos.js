@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{r as t}from"./use-navigation-preferences-qe8RrrVY.js";import{n}from"./use-project-crumb-props-D61XO71J.js";var r=e();function i(e){let{workspaceSlug:i,projectId:a,...o}=e,{preferences:s}=t();return s.navigationMode===`TABBED`?null:(0,r.jsx)(n,{workspaceSlug:i,projectId:a,...o})}export{i as t};

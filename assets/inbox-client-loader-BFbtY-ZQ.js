@@ -1,0 +1,1 @@
+import{D as e}from"./utils-T2gBqXAl.js";var t=({params:t})=>{let{workspaceSlug:n,projectId:r}=t;throw e(`/${n}/projects/${r}/intake/`)};export{t as clientLoader};

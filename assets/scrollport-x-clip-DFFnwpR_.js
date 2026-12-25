@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{B as t}from"./CompositeRootContext-C9yzP-HP.js";var n=e(),r=`min-w-0 w-full -mx-0.5 overflow-x-clip px-0.5`;function i({children:e,className:i}){return(0,n.jsx)(`div`,{className:t(r,i),children:e})}export{i as t};

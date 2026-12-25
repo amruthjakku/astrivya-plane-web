@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{g as t}from"./dist-Ze8i-dj6.js";import{t as n}from"./badge-Dw8SzEJf.js";var r=e();function i(e){let{count:i,className:a=``}=e;return(0,r.jsx)(`span`,{className:t(`inline-flex flex-shrink-0 items-center`,a),children:(0,r.jsx)(n,{variant:`brand`,size:`xs`,label:String(i)})})}export{i as t};

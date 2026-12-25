@@ -1,0 +1,1 @@
+import{I as e,T as t}from"./CompositeRootContext-C9yzP-HP.js";import{S as n}from"./menu-item-CMeVRpnV.js";function r({render:r,...i}){return t({defaultTagName:`div`,render:r,props:e({className:n()},i)})}export{r as t};

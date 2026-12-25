@@ -1,0 +1,1 @@
+import{W as e,Y as t}from"./utils-T2gBqXAl.js";var n=t(e(),1);function r({value:e,defaultValue:t,onValueChange:r}){let i=e!==void 0,[a,o]=n.useState(t);return[i?e:a,n.useCallback(e=>{i||o(e),r?.(e)},[i,r])]}export{r as t};

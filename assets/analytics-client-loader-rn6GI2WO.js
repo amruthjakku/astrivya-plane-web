@@ -1,0 +1,1 @@
+import{D as e}from"./utils-T2gBqXAl.js";var t=({params:t})=>{let{workspaceSlug:n}=t;throw e(`/${n}/analytics/overview/`)};export{t as clientLoader};

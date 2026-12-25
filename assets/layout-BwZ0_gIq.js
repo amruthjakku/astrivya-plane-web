@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{a as t,t as n}from"./components-B_yEAN_2.js";var r=e(),i=()=>[{title:`Sign up - Plane`},{name:`robots`,content:`index, nofollow`}],a=t(function(){return(0,r.jsx)(n,{})});export{a as default,i as meta};

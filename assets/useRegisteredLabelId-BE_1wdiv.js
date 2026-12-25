@@ -1,0 +1,1 @@
+import{w as e}from"./CompositeRootContext-C9yzP-HP.js";import{t}from"./useBaseUiId-LDuBEz7L.js";function n(n,r){let i=t(n);return e(()=>(r(i),()=>{r(e=>e===i?void 0:e)}),[i,r]),i}export{n as t};

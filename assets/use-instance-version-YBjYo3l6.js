@@ -1,0 +1,1 @@
+import{a as e}from"./dist-DLXPIo-v.js";import{z as t}from"./dist-Ze8i-dj6.js";import{t as n}from"./use-instance-DKkwebFV.js";var r=()=>{let{t:r}=e(),{instance:i}=n(),a=i?.current_version;return a?`${r(`version`)}: ${t(a)}`:void 0};export{r as t};

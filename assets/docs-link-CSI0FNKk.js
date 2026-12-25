@@ -1,0 +1,1 @@
+import{a as e}from"./dist-DLXPIo-v.js";import{t}from"./jsx-runtime-C9iG42gB.js";import{t as n}from"./anchor-button-DcdnXD6j.js";var r=t();function i({href:t}){let{t:i}=e();return(0,r.jsx)(`span`,{className:`ms-1 inline-flex align-middle`,children:(0,r.jsx)(n,{variant:`secondary`,size:`xs`,href:t,external:!0,label:i(`docs`)})})}export{i as t};

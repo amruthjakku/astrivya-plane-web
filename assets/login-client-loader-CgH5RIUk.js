@@ -1,0 +1,1 @@
+import{D as e}from"./utils-T2gBqXAl.js";var t=()=>{throw e(`/`)};export{t as clientLoader};

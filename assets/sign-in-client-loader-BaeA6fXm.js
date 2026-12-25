@@ -1,0 +1,1 @@
+import{D as e}from"./utils-T2gBqXAl.js";var t=({request:t})=>{throw e(`/${new URL(t.url).search}`)};export{t as clientLoader};

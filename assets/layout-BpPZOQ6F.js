@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{a as t,t as n}from"./components-B_yEAN_2.js";import{t as r}from"./mobxreact.esm-D9vy1pLZ.js";var i=e();function a(){return(0,i.jsx)(n,{})}var o=t(r(a));export{o as default};

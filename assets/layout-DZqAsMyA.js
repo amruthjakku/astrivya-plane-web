@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{a as t,t as n}from"./components-B_yEAN_2.js";var r=e(),i=t(function(){return(0,r.jsx)(n,{})}),a=()=>[{title:`Invitations`}];export{i as default,a as meta};

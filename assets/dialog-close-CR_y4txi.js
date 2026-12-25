@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C9iG42gB.js";import{I as t,T as n}from"./CompositeRootContext-C9yzP-HP.js";import{m as r}from"./alert-dialog-title-Z_ot_uRx.js";import{l as i}from"./dialog-main-mfqgjbhI.js";function a({render:e,...r}){return n({defaultTagName:`div`,render:e,props:t({className:i()},r)})}var o=e();function s(e){return(0,o.jsx)(r,{...e})}export{a as n,s as t};

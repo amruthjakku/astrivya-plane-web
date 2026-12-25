@@ -1,0 +1,1 @@
+import{W as e}from"./utils-T2gBqXAl.js";import{t}from"./jsx-runtime-C9iG42gB.js";import{t as n}from"./lib-DRc2N_pv.js";import{t as r}from"./helper-C6C1ZCJ7.js";e();var i=t();function a({href:e,replace:t,prefetch:a,scroll:o,shallow:s,...c}){return(0,i.jsx)(n,{to:r(e),replace:t,...c})}export{a as t};

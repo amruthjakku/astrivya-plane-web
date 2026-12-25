@@ -1,0 +1,1 @@
+import{W as e,Y as t}from"./utils-T2gBqXAl.js";import{t as n}from"./jsx-runtime-C9iG42gB.js";import{Ut as r}from"./document-collaborative-events-CSUPthZB-DkIDrb3p.js";import{a as i,o as a}from"./toolbar-group-c9M6_P4P.js";var o=t(e(),1),s=n();function c({size:e,render:t,...n}){let c=o.useContext(a);return(0,s.jsx)(i,{...n,render:(0,s.jsx)(r,{size:e??c,render:t})})}export{c as t};
